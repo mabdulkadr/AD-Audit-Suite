@@ -1,6 +1,10 @@
 ﻿<#
+.TITLE
+    AD Credential Hygiene - Enhanced Dashboard
+
 .SYNOPSIS
     AD Credential Hygiene - Enhanced Dashboard
+
 .DESCRIPTION
     Standalone dashboard assessing the password, lockout, and credential posture of a domain.
     Emits a single self-contained interactive HTML report (dark/light) with an insights
@@ -21,6 +25,19 @@
 
     Optional sources degrade gracefully (LAPS schema absent, KDS module missing, no rights) and
     are reported as "Not available" rather than failing. No object is modified.
+
+.TAGS
+    ActiveDirectory, Security Audit, Reporting
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Read access to Active Directory objects (ActiveDirectory module)
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
 .PARAMETER OutputPath
     Folder to save the HTML report. Defaults to the current directory.
 .PARAMETER ServiceAccountStalePasswordDays
@@ -36,9 +53,11 @@
 .EXAMPLE
     .\AD-CredentialHygiene-Enhanced.ps1 -OutputPath C:\Reports -StaleComputerDays 60
 .NOTES
-    Author  : Mohamed ZEGHLACHE
     Project : Active Directory Audit Suite (Credential Hygiene module)
 #>
+
+#Requires -Version 5.1
+
 [CmdletBinding()]
 param(
     [string]$OutputPath = (Get-Location).Path,

@@ -1,4 +1,7 @@
 <#
+.TITLE
+    AD Overview - Active Directory summary dashboard (interactive HTML)
+
 .SYNOPSIS
     AD Overview - Active Directory summary dashboard (interactive HTML).
 
@@ -18,6 +21,18 @@
     self-contained (no external scripts, no telemetry) and is written only to the output
     folder you choose.
 
+.TAGS
+    ActiveDirectory, Reporting
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Read access to Active Directory objects (ActiveDirectory module)
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
 .PARAMETER OutputPath
     Folder to save the HTML report. Defaults to the current directory.
 
@@ -27,13 +42,15 @@
 .PARAMETER OpenReport
     Open the report when finished (default: $true).
 
-.NOTES
-    Author  : Mohamed ZEGHLACHE
-    Project : Active Directory Audit Suite (Overview module)
-
 .EXAMPLE
     .\AD-Overview.ps1
+
+.NOTES
+    Project : Active Directory Audit Suite (Overview module)
 #>
+
+#Requires -Version 5.1
+
 [CmdletBinding()]
 param(
     [string]$OutputPath = (Get-Location).Path,

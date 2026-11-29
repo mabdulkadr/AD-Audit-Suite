@@ -1,6 +1,10 @@
 ﻿<#
+.TITLE
+    AD Trust Relationships - Enhanced Dashboard
+
 .SYNOPSIS
     AD Trust Relationships - Enhanced Dashboard
+
 .DESCRIPTION
     Standalone dashboard that enumerates every Active Directory trust and assesses its
     security posture. Emits a single self-contained interactive HTML report (dark/light)
@@ -24,6 +28,19 @@
       - Stale trust (not modified in a long time)             -> review
 
     No hardcoded paths or names - everything is discovered live from the current domain.
+
+.TAGS
+    ActiveDirectory, Trusts, Security Audit, Reporting
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Read access to trust objects and domain controllers (ActiveDirectory module)
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
 .PARAMETER OutputPath
     Folder to save the HTML report. Defaults to the current directory.
 .PARAMETER TestConnectivity
@@ -35,10 +52,11 @@
 .EXAMPLE
     .\AD-TrustRelationships-Enhanced.ps1 -OutputPath C:\Reports -TestConnectivity:$false
 .NOTES
-    Author  : Mohamed ZEGHLACHE
     Project : Active Directory Audit Suite (Trust Relationships module)
-
 #>
+
+#Requires -Version 5.1
+
 [CmdletBinding()]
 param(
     [string]$OutputPath = (Get-Location).Path,

@@ -1,4 +1,7 @@
 <#
+.TITLE
+    AD Infrastructure Topology - interactive, self-contained HTML viewer
+
 .SYNOPSIS
     AD Infrastructure Topology - interactive, self-contained HTML viewer.
 
@@ -18,10 +21,17 @@
     If a compatible $AuditResults object from a broader audit run is present in
     the current session it will be reused; otherwise the script queries AD live.
 
-.NOTES
-    Author  : Mohamed ZEGHLACHE
-    Project : Active Directory Audit Suite (this is the Topology module)
-    License : See repository
+.TAGS
+    ActiveDirectory, Topology, Reporting
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Read access to forest, domain, site, and domain controller objects (ActiveDirectory module)
+
+.AUTHOR
+    Mohammad Abdelkader Omar
 
 .PARAMETER OutputPath
     Folder to save the report. Defaults to the current directory.
@@ -34,7 +44,14 @@
 
 .EXAMPLE
     .\AD-Topology.ps1 -OutputPath C:\Reports -OpenReport:$false
+
+.NOTES
+    Project : Active Directory Audit Suite (this is the Topology module)
+    License : See repository
 #>
+
+#Requires -Version 5.1
+
 [CmdletBinding()]
 param(
     [string]$OutputPath = (Get-Location).Path,
