@@ -6,10 +6,10 @@
 
 A set of PowerShell scripts that read your live environment and write a portable, interactive report for each area of Active Directory health and security.
 
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0F172A?style=for-the-badge)](#️-requirements)
-[![Docs](https://img.shields.io/badge/Docs-HTML%20Reports-10B981?style=for-the-badge)](#-modules)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](#-license)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0F172A?style=flat-square)](#️-requirements)
+[![Docs](https://img.shields.io/badge/Docs-HTML%20Reports-10B981?style=flat-square)](#-modules)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](#-license)
 
 </div>
 
@@ -194,15 +194,15 @@ See [CHANGELOG.md](CHANGELOG.md) for the full release history.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes.
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ## 👤 Author
 
 **Mohamed ZEGHLACHE**, Hybrid Cloud Engineer.
 
 If this is useful, a ⭐ on the repo is appreciated, and feedback / issues are welcome.
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ## ⚠️ Disclaimer
 
