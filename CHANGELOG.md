@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased]
+
+### Changed
+- README restructured to the unified documentation standard (English-only, fixed section order and icon map). Demo, examples, and roadmap links corrected to their real paths under `AD-Assessment-PowerShell-Script/`; Project Structure corrected to the real tree; run commands updated to the real script paths. Added CONTRIBUTING.md. (2026-12-29)
+
 ## [1.3.0] — 2026-08-08
 
 ### Added
