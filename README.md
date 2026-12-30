@@ -9,6 +9,7 @@ A set of PowerShell scripts that read your live environment and write a portable
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0F172A?style=flat-square)](#️-requirements)
 [![Docs](https://img.shields.io/badge/Docs-HTML%20Reports-10B981?style=flat-square)](#-modules)
+[![CI](https://github.com/mabdulkadr/AD-Audit-Suite/actions/workflows/ci.yml/badge.svg)](https://github.com/mabdulkadr/AD-Audit-Suite/actions)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](#-license)
 
 </div>
@@ -199,6 +200,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose changes.
 **Mohamed ZEGHLACHE**, Hybrid Cloud Engineer.
 
 If this is useful, a ⭐ on the repo is appreciated, and feedback / issues are welcome.
+
+Tool page: [AD-Audit-Suite on momar.tech](https://www.momar.tech/p/ad-assessment-suite-tool.html)
 
 ## 📄 License
 
